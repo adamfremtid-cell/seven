@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seven-dataflow"
+version = "0.1.0"
+description = "Deterministic software detection and verification toolkit"
+requires-python = ">=3.12"
+
+[project.scripts]
+seven = "seven.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
